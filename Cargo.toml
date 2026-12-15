@@ -36,7 +36,7 @@ rhai = { version = "1", features = ["serde", "sync"] }
 
 # Path handling
 camino = "1.2"
-walkdir = "2.4"
+walkdir = "3.0"
 
 # Validation
 regex = "1.12"
